@@ -1,6 +1,12 @@
-# **O olhar estranho**: uma leitura hermenêutico-fenomenológica de* “O Ovo e a Galinha” *de Clarice Lispector.
+<link rel="stylesheet" href="/Filosofia-Net/css/fj.css">
+<link rel="icon" type="image/png" href="/Filosofia-Net/img/fj-favicon.jpg">
 
-## Introdução
+[← Voltar para FJ - O Louco](/Filosofia-Net/FJ_O_Louco)
+
+## **O olhar estranho**: uma leitura hermenêutico-fenomenológica de* “O Ovo e a Galinha” *de Clarice Lispector.
+## F.J. e D.G.S.
+
+### Introdução
 
 Este texto foi iniciado em 2018, durante nosso percurso na graduação em Filosofia na Universidade Federal de Pelotas. Afetados pela leitura fenomenológica na época, estávamos afoitos para aplicá-la, como um exercício de autotensionamento filosófico. Esse desejo de inventividade conceitual encontrou solo fértil na obra de Clarice Lispector, essa grande escritora da nossa cultura nacional.&#32;
 
