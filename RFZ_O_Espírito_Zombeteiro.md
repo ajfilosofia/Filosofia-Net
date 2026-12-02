@@ -216,7 +216,8 @@ P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafael
 2. **A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção**
 	1. Um rascunho de um livro que pretendo publicar aqui. Se funcionar: ótimo. Se não: fingimos que foi um delírio.
 		1. [Elementos Pré-Textuais](RFZ_Pré-Textuais)
-		2. [Cap. 3 - O Colar Budista](RFZ_O_Colar_Budista)
+		2. [Nota Metodológica](RFZ_Nota_Metodológica)
+		3. [Cap. 3 - O Colar Budista](RFZ_O_Colar_Budista)
 3. [A Tecnologização Do Sagrado E A Crise Do Indivíduo Contemporâneo](RFZ_A_Tecnologização_do_Sagrado_e_a_Crise_do_Indivíduo_Contemporâneo)
 	1. Algaravias bruxuleantes sobre a ideia de colocar um copo d'água na frente da TV para ser abençoado
 4. [O Gênero Documental Como Discurso Científico - Educação E Linguagem Audiovisual](RFZ_O_Gênero_Documental)
