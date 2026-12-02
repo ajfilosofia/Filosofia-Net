@@ -177,7 +177,7 @@
 
 <div class="lista-leitura" markdown="1">
 
-1. Manuscritos Econômicos Filosóficos de 1844 (Karl Marx) {santanista}
+1. Manuscritos Econômicos Filosóficos de 1844 (Karl Marx) {santanista} - 01/12/2026
 	1. Votos
 		1. fjnet
 		2. rafzmilhomens
