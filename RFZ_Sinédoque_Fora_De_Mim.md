@@ -204,6 +204,7 @@ A ideia surgiu quando desafiei (na verdade, foi uma proposta) os colegas, a part
 Sinédoque é uma figura de linguagem na qual se toma a parte pelo todo. Eu não sou uma série de áudios e, talvez, uma simples nota de rodapé sintetize toda essa verborragia e toda essa existência. 
 
 > "Conhece-te a ti mesmo", Templo de Delfos
+
 ## Introdução[^1]
 
 Este autorretrato tem o objetivo de compreender as estratégias de criação e desenvolvimento do arco da auto-narrativa de um ego em contexto de interação mediada com um alter via mídia social em diálogo de cunho amistoso. Com base na perspectiva sistêmica (grafos, redes sociais e pensamento sistêmico) e comunicacional (enquadramento e mídias sociais), defende-se que a estratégia do ego é avocar a responsabilidade de outrem a fim de reestruturar o conteúdo memorial de maneira que reforce o que percebe como valores do alter naquele contexto,[^2] como "liberdade" e que a estratégia tem como falhas a falta de percepção do contexto externo ao sujeito (a interação com o alter e a agência de outrem) e a super-dependência do conteúdo cognitivo (a memória) do ego. O material analisado foi uma série de mensagens e áudios enviados e recebidos via mensageiro instantâneo. O material é analisado e descrito neste texto, confeccionado pelo próprio ego e objeto do ensaio.
