@@ -226,6 +226,8 @@ P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafael
 	1. Acerca do que vemos e ignoramos
 6. [Da Natureza Gentil](RFZ_Da_Natureza_Gentil)
 	1. Uma reflexão sobre ética
+7. [Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](RFZ_Sinédoque_Fora_De_Mim)
+	1. Entre por sua conta e risco
 
 ## [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/)
 
