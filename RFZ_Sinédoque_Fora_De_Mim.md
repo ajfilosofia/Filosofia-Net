@@ -184,7 +184,19 @@
 
 # Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto
 
+![Girafa](/img/girafa.jpeg)
+
+> Para todos verem: jovem mascarado com o rosto contra o vidro.
+
+
 [RFZ O Espírito Zombeteiro](RFZ_O_Espírito_Zombeteiro)
+
+## Sumário
+
+1. [Preparação Do Contexto](#preparação-do-contexto)
+2. [Estabelecimento Da Estratégia Central](#estabelecimento-da-estratégia-central)
+3. [Consequências](#consequências)
+4. [Conclusão](#conclusão)
 
 A ideia surgiu quando desafiei (na verdade, foi uma proposta) os colegas, a partir de nossas conversas, a escrevermos cada um sobre quem somos nós, mas do ponto de vista da astrologia. Eu conheço bastante de astrologia, mas eles não. Portanto, fiz o exercício inverso para nivelarmos o desafio e sermos justos: escrever sobre quem sou eu sem usar a astrologia. Como o tema para a escrita era "filosofia atópica" e, por atópico, assume-se algo "inclassificável" ou "sem lugar", fiz do texto um experimento, uma performance, um agitar de tubos de ensaio. Talvez explodam?
 {: .capitular}
@@ -231,6 +243,10 @@ Observa-se que mesmo que o esquema apresente pontos positivos em seus extremos e
 
 A estratégia geral do sujeito é validar-se a partir do olhar pressuposto do alter[^6], desenvolvendo uma narrativa cujo desenho evoca uma "redenção" após uma série de pontos negativos. O sujeito cria uma narrativa densa, sem picos durante o seu desenvolvimento, mas com um profundo vale a fim de reforçar o contraste proposto pelo ponto de virada do valor da chave final. No entanto, qualitativamente, a narrativa inteira baseia-se na estratégia da avocação da responsabilidade para defender a liberdade (tida aqui com o sentido diferente do sentido corrente) de outrem. O que desconsidera o contexto externo à memória do sujeito, a capacidade de agência de outros atores mas denota a percepção do sujeito de que o valor "liberdade" é relevante para o alter, por ser o receptor, o destinatário único, da narrativa.
 {: .capitular}
+
+[RFZ O Espírito Zombeteiro](RFZ_O_Espírito_Zombeteiro)
+
+03 de Dezembro de 2026 às 04h25, Brasília - DF, Brasil
 
 [^1]: Quando eu comecei o texto eu não queria que a minha voz aparecesse. Pois, sem personalizar-me, integrar-me ao texto, fica a cargo do leitor preencher as lacunas. Imaginar o que é real e o que não é. O que é verdade, o que de fato importa, quem sou eu e qual o objetivo desse exercício, afinal. No entanto, acho que as notas são o texto. Minha voz sente a necessidade de entrar implicando-se.
 
