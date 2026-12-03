@@ -193,10 +193,11 @@
 
 ## Sumário
 
-1. [Preparação Do Contexto](#preparação-do-contexto)
-2. [Estabelecimento Da Estratégia Central](#estabelecimento-da-estratégia-central)
-3. [Consequências](#consequências)
-4. [Conclusão](#conclusão)
+1. [Introdução](#introdução)
+2. [Preparação Do Contexto](#preparação-do-contexto)
+3. [Estabelecimento Da Estratégia Central](#estabelecimento-da-estratégia-central)
+4. [Consequências](#consequências)
+5. [Conclusão](#conclusão)
 
 A ideia surgiu quando desafiei (na verdade, foi uma proposta) os colegas, a partir de nossas conversas, a escrevermos cada um sobre quem somos nós, mas do ponto de vista da astrologia. Eu conheço bastante de astrologia, mas eles não. Portanto, fiz o exercício inverso para nivelarmos o desafio e sermos justos: escrever sobre quem sou eu sem usar a astrologia. Como o tema para a escrita era "filosofia atópica" e, por atópico, assume-se algo "inclassificável" ou "sem lugar", fiz do texto um experimento, uma performance, um agitar de tubos de ensaio. Talvez explodam?
 {: .capitular}
