@@ -34,3 +34,4 @@ F.J.
 4. [Wittgenstein: sobre a possibilidade de uma linguagem privada](FJ_linguagem-privada)
 5. [Para que serve a filosofia? Para incomodar!](FJ_para-que-filosofia)
 6. [O olhar estranho: uma leitura hermenêutico-fenomenológica de “O Ovo e a Galinha” de Clarice Lispector.](FJ_ovo-galinha)
+7. [O que a filosofia não diz: o atópico como potência](FJ_atopico)
