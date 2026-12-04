@@ -153,4 +153,5 @@
 - [O filosofar é o mesmo que roteirizar](SANT_filosofar-roteirizar)
 - ["Para que serve a filosofia?" — Uma investigação literalmente inútil.](SNT_Para_Que_Serve_A_Filosofia)
 - [O Amor: o princípio dos princípios filosóficos](SNT_O_Amor)
+- [Das Revelações da Noite ou Notas de uma Filosofia Atópica](SNT_filosofia-atopica)
 
