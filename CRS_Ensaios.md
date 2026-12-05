@@ -1,0 +1,35 @@
+
+<link rel="stylesheet" href="/Filosofia-Net/css/crs.css">
+
+<div class="diaspora-header">
+  <div class="diaspora-network">FILOSOFIA-NET</div>
+  <div class="diaspora-initials">CRS</div>
+  <h1 class="diaspora-title">Diáspora</h1>
+  <div class="diaspora-fields">PSICOLOGIA · FILOSOFIA · LITERATURA</div>
+  <nav class="diaspora-menu">
+    <a href="DA_Dio_Anfibio">Início</a>
+    <a href="CRS_Cronicas">Crônicas</a>
+    <a href="CRS_Ensaios"><strong>Ensaios</strong></a>
+    <a href="CRS_Fragmentos">Fragmentos</a>
+    <a href="CRS_Leituras">Leituras</a>
+    <a href="CRS_Sobre">Sobre</a>
+  </nav>
+</div>
+
+# Ensaios
+
+<div class="diaspora-motto">
+Investigações e reflexões sobre a existência, o sujeito e a sociedade.
+</div>
+
+---
+
+## [Para que serve a filosofia?](DA_Pra_que_serve)
+
+*Quem está perguntando?*
+
+---
+
+<div class="diaspora-footer">
+CRS — Diáspora · Filosofia-Net
+</div>
