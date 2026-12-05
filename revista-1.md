@@ -1,6 +1,6 @@
 # Revista Filosofia-net #1
 
-![Pensador](/img/revista1.jpg)
+![Pensador](/img/revista1.jpg) 
 
 O projeto Filosofia-net nasceu com o objetivo de agregar interessados na prática filosófica em função de um ciberespaço próprio ao diálogo saudável e respeitoso. Sua origem sofre influência da lógica descentralizada do Fediverso, que congrega pessoas em função de seus interesses de forma orgânica.
 
