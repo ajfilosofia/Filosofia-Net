@@ -43,7 +43,7 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 /* imagem de capa */
 .figura { margin-bottom: 3.5rem; }
 .figura p { margin: 0; }
-.figura img { display: block; width: 100%; height: auto; border: 5px solid var(--concreto); box-shadow: var(--sombra); }
+.figura img { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; border: 5px solid var(--concreto); box-shadow: var(--sombra); }
 /* texto de apresentação */
 .texto-revista { background: var(--verde-painel); border: 5px solid var(--concreto); box-shadow: var(--sombra); padding: 1.75rem; margin-bottom: 3.5rem; }
 .texto-revista p { margin: 0 0 1.2rem; text-align: left; }
