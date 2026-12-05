@@ -2,26 +2,74 @@
 html { background: #c9a883; }
 body {
   box-sizing: border-box;
-  max-width: 800px;
-  margin: 24px auto;
-  padding: 24px 32px;
-  background: #f3e6d3;
+  max-width: 820px;
+  margin: 28px auto;
+  padding: 32px 40px 40px;
+  background: #f6ecdc;
   color: #000;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.1rem;
-  line-height: 1.7;
-  border-radius: 8px;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+  line-height: 1.75;
+  border-top: 8px solid #5a3a22;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
 }
-header, .site-header, h1, h2 { text-align: center; }
-p, li { text-align: justify; hyphens: auto; }
-img { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; }
+header, .site-header { text-align: center; }
+h1, h2 { text-align: center; font-family: Georgia, "Times New Roman", serif; }
+h1 a, .site-title {
+  color: #5a3a22;
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+}
+h1 {
+  font-size: 2.4rem;
+  line-height: 1.15;
+  margin: 0.6rem 0 1.2rem;
+  padding: 0.8rem 0;
+  border-top: 3px double #5a3a22;
+  border-bottom: 3px double #5a3a22;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+  border: 6px solid #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+p { text-align: justify; hyphens: auto; margin: 0 0 1.2rem; }
+p:has(img) + p::first-letter {
+  float: left;
+  font-size: 4.2rem;
+  line-height: 0.85;
+  padding: 0.3rem 0.5rem 0 0;
+  color: #5a3a22;
+  font-weight: bold;
+}
+h2 {
+  font-size: 1rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #5a3a22;
+  margin: 2.5rem 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #5a3a22;
+}
+h2 ~ p {
+  text-align: left;
+  padding: 0.8rem 0;
+  margin: 0;
+  border-bottom: 1px dotted #a88b6a;
+}
 a { color: #000; }
+a:hover { color: #8a3b2a; }
 @media (max-width: 600px) {
-  body { margin: 0; padding: 16px; border-radius: 0; font-size: 1rem; }
+  body { margin: 0; padding: 20px 16px 28px; font-size: 1rem; }
+  h1 { font-size: 1.7rem; }
+  p:has(img) + p::first-letter { font-size: 3.2rem; }
 }
 </style>
-
 # Revista Filosofia-net #1
 
 ![Pensador](/img/revista1.jpg) 
