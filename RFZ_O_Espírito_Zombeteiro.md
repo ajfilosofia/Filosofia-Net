@@ -182,7 +182,7 @@
     .markdown-body p { margin: 0; }
 </style>
 
-# Rfz - O Espírito Zombeteiro
+## Rfz - O Espírito Zombeteiro
 
 ![RFZ_autoretrato.jpg](/img/RFZ_autoretrato.jpg)
 
@@ -190,14 +190,14 @@
 
 
 
-## Índice
+### Índice
 
 1. [Caro Leitor](#caro-leitor)
 2. [Textos](#textos)
 3. [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/)
 4. [Correio Elegante](#correio-elegante)
 
-## Caro leitor
+### Caro leitor
 
 
 > “Então escrever é o modo de quem tem a palavra como isca: a palavra pescando o que não é palavra. Quando essa não-palavra —a entrelinha —morde a isca, alguma coisa se escreveu. Uma vez que se pescou a entrelinha, poder-se ia com alívio jogar a palavra fora. Mas aí cessa a analogia: a não palavra, ao morder a isca, incorporou-a. O que salva então é escrever distraidamente.” - Clarice Lispector, Água Viva
@@ -212,7 +212,7 @@ Forte abraço.
 
 P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafaelmmilhomens.com).
 
-## Textos
+### Textos
 
 > Não tão filosóficos, mas ainda reflexivos
 
@@ -235,7 +235,7 @@ P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafael
 	1. Entre por sua conta e risco
 
 
-## [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/)
+### [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/)
 
 Também escrevo poesia. Mas em outro blog. Se você tiver interesse o título é o link para o blog. Só clicar. Talvez eu poetize melhor do que filosofe...
 {: .capitular}
@@ -247,7 +247,7 @@ Também escrevo poesia. Mas em outro blog. Se você tiver interesse o título é
 > Paulo Leminski
 
 
-## Correio Elegante
+### Correio Elegante
 
 >Recebo o crack, colante, dinheiro parco, embrulhado em papel carbono e barbante, até cabelo cortado, retrato de 3x4, pra batizado distante, recebo até, meu senhor, uma carta de amor
 
