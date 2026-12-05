@@ -150,7 +150,7 @@ O pensamento!
 
 <h2 class="titulo-bloco" id="revista">Revista Filosofia-net</h2>
 
-<a class="capa" href="Lista_De_Revistas">
+<a class="capa" href="revista-1">
   <span class="capa-faixa"><span>Periódico de ideias</span><span>Edições</span></span>
   <span class="capa-corpo">
     <span class="capa-titulo">Revista<br>Filosofia-net</span>
