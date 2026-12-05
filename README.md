@@ -100,6 +100,19 @@ a.laje:hover, .coluna-lateral a:hover { color: var(--concreto-claro); background
 .carimbo small { display: block; font-size: 0.78rem; letter-spacing: 0.15em; }
 .carimbo b { display: block; margin: 0.25rem 0; font-family: var(--pesado); font-weight: 900; font-size: 1.6rem; color: var(--concreto-claro); }
 @media (max-width: 700px) { .rodape { grid-template-columns: 1fr; justify-items: center; gap: 1.75rem; } }
+/* revista: capa de periódico */
+.capa { display: flex; flex-direction: column; margin-bottom: 3.5rem; background: var(--granulado) var(--concreto); color: var(--preto); border: 5px solid var(--preto); box-shadow: var(--sombra); overflow: hidden; }
+a.capa, a.capa:visited { color: var(--preto); text-decoration: none; }
+.capa-faixa { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 1.25rem; background: var(--preto); color: var(--concreto-claro); font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; }
+.capa-corpo { display: block; padding: 2rem 1.5rem 1.25rem; }
+.capa-titulo { display: block; font-family: var(--pesado); font-weight: 900; text-transform: uppercase; font-size: clamp(2.2rem, 7vw, 5rem); line-height: 0.95; letter-spacing: -0.04em; }
+.capa-lema { display: block; max-width: 38em; margin-top: 1.25rem; padding-top: 0.75rem; border-top: 6px solid var(--preto); font-weight: 700; }
+.capa-base { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin: 0 1.5rem; padding: 0.9rem 0 1.25rem; border-top: 4px solid var(--preto); font-weight: 700; text-transform: uppercase; }
+.capa-numero { font-family: var(--pesado); font-weight: 900; font-size: 1.4rem; }
+a.capa:hover { background-color: var(--preto); color: var(--concreto-claro); }
+a.capa:hover .capa-faixa { background: var(--concreto); color: var(--preto); }
+a.capa:hover .capa-lema, a.capa:hover .capa-base { border-color: var(--concreto-claro); }
+@media (max-width: 520px) { .capa-base { flex-direction: column; align-items: flex-start; } }
 </style>
 
 <h2 class="subtitulo">Um ciberespaço para trocar uma ideia descontraída sobre filosofia</h2>
@@ -134,6 +147,20 @@ O pensamento!
   <p class="placa">“As tecnologias modificam o pensamento?”</p>
   <p class="placa">“A máquina pode pensar?”</p>
 </div>
+
+<h2 class="titulo-bloco" id="revista">Revista Filosofia-net</h2>
+
+<a class="capa" href="Lista_De_Revistas">
+  <span class="capa-faixa"><span>Periódico de ideias</span><span>Edições</span></span>
+  <span class="capa-corpo">
+    <span class="capa-titulo">Revista<br>Filosofia-net</span>
+    <span class="capa-lema">Ensaios, traduções e produções das leituras coletivas, reunidos em edições.</span>
+  </span>
+  <span class="capa-base">
+    <span class="capa-numero">Nº 01</span>
+    <span class="capa-acesso">Ver todas as edições →</span>
+  </span>
+</a>
 
 <h2 class="titulo-bloco" id="blogs">Blogs</h2>
 
@@ -181,6 +208,7 @@ Este espaço é um espaço de trocas de ideias. Diálogo intensivo e descontinua
   <div class="phi" aria-hidden="true">φ</div>
   <nav class="atalhos" aria-label="Atalhos">
     <a href="{{ '/' | relative_url }}">Início</a>
+    <a href="#revista">Revista</a>
     <a href="#blogs">Blogs</a>
     <a href="Lista_De_Leitura_Oficial">Lista de leitura</a>
     <a href="#">Voltar ao topo ↑</a>
