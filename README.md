@@ -1,3 +1,6 @@
+---
+title: Filosofia-Net
+---
 <style>
 :root {
   --preto: #000;
