@@ -1,3 +1,27 @@
+<style>
+html { background: #c9a883; }
+body {
+  box-sizing: border-box;
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 24px 32px;
+  background: #f3e6d3;
+  color: #000;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+header, .site-header, h1, h2 { text-align: center; }
+p, li { text-align: justify; hyphens: auto; }
+img { display: block; max-width: 100%; height: auto; margin: 1.5rem auto; }
+a { color: #000; }
+@media (max-width: 600px) {
+  body { margin: 0; padding: 16px; border-radius: 0; font-size: 1rem; }
+}
+</style>
+
 # Revista Filosofia-net #1
 
 ![Pensador](/img/revista1.jpg) 
