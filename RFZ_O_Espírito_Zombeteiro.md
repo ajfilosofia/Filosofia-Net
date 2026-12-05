@@ -199,9 +199,7 @@
 
 ### Caro leitor
 
-
-> “Então escrever é o modo de quem tem a palavra como isca: a palavra pescando o que não é palavra. Quando essa não-palavra —a entrelinha —morde a isca, alguma coisa se escreveu. Uma vez que se pescou a entrelinha, poder-se ia com alívio jogar a palavra fora. Mas aí cessa a analogia: a não palavra, ao morder a isca, incorporou-a. O que salva então é escrever distraidamente.” - Clarice Lispector, Água Viva
-
+> Não tão filosófo, mas ainda reflexivo
 
 Sou comunicólogo e faço um monte de coisas, mas minha área não é a filosofia. Entrei pro grupo Filosofia-Net logo no começo, pois aprender e conhecer é minha paixão. Especialmente quando se faz isso em grupo.
 {: .capitular}
@@ -214,7 +212,8 @@ P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafael
 
 ### Textos
 
-> Não tão filosóficos, mas ainda reflexivos
+
+> “Então escrever é o modo de quem tem a palavra como isca: a palavra pescando o que não é palavra. Quando essa não-palavra —a entrelinha —morde a isca, alguma coisa se escreveu. Uma vez que se pescou a entrelinha, poder-se ia com alívio jogar a palavra fora. Mas aí cessa a analogia: a não palavra, ao morder a isca, incorporou-a. O que salva então é escrever distraidamente.” - Clarice Lispector, Água Viva
 
 -  **A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção**
 	- [Elementos Pré-Textuais](RFZ_Pré-Textuais)
