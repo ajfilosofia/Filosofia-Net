@@ -154,7 +154,7 @@
   }
   pre { padding: 1em; overflow-x: auto; }
   img {
-    max-width: 100%;
+    max-width: 50%;
     height: auto;
     border-radius: 12px; 
     filter: sepia(0.15);
