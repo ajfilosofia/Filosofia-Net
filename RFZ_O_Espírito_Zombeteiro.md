@@ -182,39 +182,16 @@
     .markdown-body p { margin: 0; }
 </style>
 
-## Rfz - O Espírito Zombeteiro
+## [Rfz- O Espírito Zombeteiro](https://rafaelmmilhomens.com) 
 
 ![RFZ_autoretrato.jpg](/img/RFZ_autoretrato.jpg)
 
-> _Legenda para todos verem: um busto masculino sem qualquer pelo de olhos fechados contra um fundo com o mesmo tom de pele. O busto é meu._
-
-
-
-### Índice
-
-1. [Caro Leitor](#caro-leitor)
-2. [Textos](#textos)
-3. [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/)
-4. [Correio Elegante](#correio-elegante)
-
-### Caro leitor
-
-> Não tão filosófo, mas ainda reflexivo
-
-Sou comunicólogo e faço um monte de coisas, mas minha área não é a filosofia. Entrei pro grupo Filosofia-Net logo no começo, pois aprender e conhecer é minha paixão. Especialmente quando se faz isso em grupo.
-{: .capitular}
-
-Meus textos devem passar por muitos assuntos, pois eu sou meio de ter visão aérea sobre muitas coisas. Espero, de coração, que com a ajuda dos meus colegas do grupo eu possa entregar raciocínios ao menos de fácil compreensão e que lhes agrade o conteúdo aqui.
-
-Forte abraço.
-
-P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafaelmmilhomens.com).
+> _Para todos verem: um busto masculino, sem qualquer pêlo, e de olhos fechados contra um fundo com o mesmo tom de pele._
 
 ### Textos
 
-> “Então escrever é o modo de quem tem a palavra como isca: a palavra pescando o que não é palavra. Quando essa não-palavra —a entrelinha —morde a isca, alguma coisa se escreveu. Uma vez que se pescou a entrelinha, poder-se ia com alívio jogar a palavra fora. Mas aí cessa a analogia: a não palavra, ao morder a isca, incorporou-a. O que salva então é escrever distraidamente.” - Clarice Lispector, Água Viva
-
--  **A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção**
+- [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/) 
+- **A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção**
 	- [Elementos Pré-Textuais](RFZ_Pré-Textuais)
 	- [Nota Metodológica](RFZ_Nota_Metodológica)
 	- [Cap. 3 - O Colar Budista](RFZ_O_Colar_Budista)
@@ -225,22 +202,7 @@ P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafael
 - [Da Natureza Gentil](RFZ_Da_Natureza_Gentil)
 - [Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](RFZ_Sinédoque_Fora_De_Mim)
 
-
-### [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/)
-
-Também escrevo poesia. Mas em outro blog. Se você tiver interesse o título é o link para o blog. Só clicar. Talvez eu poetize melhor do que filosofe...
-{: .capitular}
-
-> "[...] Todo bairro tem um louco
-> que o bairro trata bem
-> só falta mais um pouco
-> pra eu ser tratado também"
-> Paulo Leminski
-
-
 ### Correio Elegante
-
->Recebo o crack, colante, dinheiro parco, embrulhado em papel carbono e barbante, até cabelo cortado, retrato de 3x4, pra batizado distante, recebo até, meu senhor, uma carta de amor
 
 Quer falar comigo? Eu também quero falar com você! Temos muito o que conversar...
 {: .capitular}
