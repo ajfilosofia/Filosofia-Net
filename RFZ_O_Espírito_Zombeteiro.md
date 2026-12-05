@@ -189,14 +189,13 @@
 > _Legenda para todos verem: um busto masculino sem qualquer pelo de olhos fechados contra um fundo com o mesmo tom de pele. O busto é meu._
 
 
+
 ## Índice
 
 1. [Caro Leitor](#caro-leitor)
 2. [Textos](#textos)
 3. [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/)
 4. [Correio Elegante](#correio-elegante)
-
-<hr>
 
 ## Caro leitor
 
@@ -212,9 +211,6 @@ Meus textos devem passar por muitos assuntos, pois eu sou meio de ter visão aé
 Forte abraço.
 
 P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafaelmmilhomens.com).
-
-<hr>
-
 ## Textos
 
 > Não tão filosóficos, mas ainda reflexivos
@@ -237,8 +233,6 @@ P.S.: para me conhecer melhor, você pode acessar [minha página](https://rafael
 7. [Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](RFZ_Sinédoque_Fora_De_Mim)
 	1. Entre por sua conta e risco
 
-<hr>
-
 ## [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/)
 
 Também escrevo poesia. Mas em outro blog. Se você tiver interesse o título é o link para o blog. Só clicar. Talvez eu poetize melhor do que filosofe...
@@ -250,8 +244,6 @@ Também escrevo poesia. Mas em outro blog. Se você tiver interesse o título é
 > pra eu ser tratado também"
 > Paulo Leminski
 
-
-<hr>
 
 ## Correio Elegante
 
