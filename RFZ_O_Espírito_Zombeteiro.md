@@ -182,16 +182,14 @@
     .markdown-body p { margin: 0; }
 </style>
 
-## [Rfz- O Espírito Zombeteiro](https://rafaelmmilhomens.com) 
+## [Rfz- O Espírito Zombeteiro](https://rafaelmmilhomens.com/sobre/) 
 
 ![RFZ_autoretrato.jpg](/img/RFZ_autoretrato.jpg)
 
 > _Para todos verem: um busto masculino, sem qualquer pêlo, e de olhos fechados contra um fundo com o mesmo tom de pele._
 
-### Textos
-
 - [Verso & Poesia](https://lacra.ia.br/rafzmilhomens/) 
-- **A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção**
+- A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção
 	- [Elementos Pré-Textuais](RFZ_Pré-Textuais)
 	- [Nota Metodológica](RFZ_Nota_Metodológica)
 	- [Cap. 3 - O Colar Budista](RFZ_O_Colar_Budista)
@@ -201,10 +199,3 @@
 - [Um País Cristão - Brasil E O Cruzeiro Do Sul](RFZ_Um_País_Cristão)
 - [Da Natureza Gentil](RFZ_Da_Natureza_Gentil)
 - [Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](RFZ_Sinédoque_Fora_De_Mim)
-
-### Correio Elegante
-
-Quer falar comigo? Eu também quero falar com você! Temos muito o que conversar...
-{: .capitular}
-
-Meu e-mail: rafzmilhomens@proton.me
