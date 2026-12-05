@@ -1,8 +1,6 @@
 
 <link rel="stylesheet" href="/Filosofia-Net/css/crs.css">
 
-<!-- ===== Cabeçalho editorial ===== -->
-
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
   <div class="diaspora-initials">CRS</div>
@@ -17,8 +15,6 @@
   </nav>
 </div>
 
-<!-- ===== Fotografia de abertura ===== -->
-
 <div class="diaspora-cover">
   <img src="/Filosofia-Net/img/crs_capa.png"
        alt="Estrada sinuosa entre montanhas ao entardecer, no Appennino parmense.">
@@ -28,28 +24,29 @@
 Mais do que oferecer respostas, Diáspora pretende ser um espaço de elaboração de perguntas.
 </div>
 
----
+<hr>
 
 <div class="diaspora-label">PUBLICAÇÃO EM DESTAQUE</div>
 
 <div class="diaspora-feature">
   <a href="CRS_As_Cidades_Do_Meu_Nome">As cidades do meu nome</a>
-  
----
+</div>
+
+<hr>
 
 <div class="diaspora-label">DO ARQUIVO</div>
 
-### [Para que serve a filosofia? — Quem está perguntando?](DA_Pra_que_serve)
+<h3><a href="DA_Pra_que_serve">Para que serve a filosofia? — Quem está perguntando?</a></h3>
 
----
+<hr>
 
-### [Nem Doeu](DA_Nem_Doeu)
+<h3><a href="DA_Nem_Doeu">Nem Doeu</a></h3>
 
----
+<hr>
 
-### [O Desalento (Ou A Janela Do Nada)](DA_O_Desalento(Ou_A_Janela_Do_Nada))
+<h3><a href="DA_O_Desalento(Ou_A_Janela_Do_Nada)">O Desalento (Ou A Janela Do Nada)</a></h3>
 
----
+<hr>
 
 <div class="diaspora-footer">
 CRS — Diáspora · Filosofia-Net
