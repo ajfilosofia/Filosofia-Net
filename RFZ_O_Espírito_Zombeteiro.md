@@ -182,15 +182,9 @@
     .markdown-body p { margin: 0; }
 </style>
 
-## [Rfz- O Espírito Zombeteiro](https://rafaelmmilhomens.com/sobre/) 
+## Rfz- O Espírito Zombeteiro[^1]
 
-- Poesia
-	- [Prosa & Verso](https://lacra.ia.br/rafzmilhomens/) 
-- Livro
-	- A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção
-		- [Elementos Pré-Textuais](RFZ_Pré-Textuais)
-		- [Nota Metodológica](RFZ_Nota_Metodológica)
-		- [Cap. 3 - O Colar Budista](RFZ_O_Colar_Budista)
+
 - Ensaios
 	- [A Tecnologização Do Sagrado E A Crise Do Indivíduo Contemporâneo](RFZ_A_Tecnologização_do_Sagrado_e_a_Crise_do_Indivíduo_Contemporâneo)
 	- [O Gênero Documental Como Discurso Científico - Educação E Linguagem Audiovisual](RFZ_O_Gênero_Documental)
@@ -198,3 +192,16 @@
 	- [Um País Cristão - Brasil E O Cruzeiro Do Sul](RFZ_Um_País_Cristão)
 	- [Da Natureza Gentil](RFZ_Da_Natureza_Gentil)
 	- [Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](RFZ_Sinédoque_Fora_De_Mim)
+- Livro
+	- A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção
+		- [Elementos Pré-Textuais](RFZ_Pré-Textuais)
+		- [Nota Metodológica](RFZ_Nota_Metodológica)
+		- [Cap. 3 - O Colar Budista](RFZ_O_Colar_Budista)
+- Poesia
+	- [Prosa & Verso](https://lacra.ia.br/rafzmilhomens/) 
+- Astrologia
+	- [Estrelas, cartas e caminhos](https://rafaelmmilhomens.com/astrologia/)
+
+{: .hr}
+
+[^1]: Sobre Rfz: [https://rafaelmmilhomens.com/sobre/](https://rafaelmmilhomens.com/sobre/)
