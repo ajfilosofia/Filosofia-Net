@@ -192,17 +192,10 @@ Este espaço é um espaço de trocas de ideias. Diálogo intensivo e descontinua
 
 <aside class="coluna-lateral" markdown="1">
 
-## LISTA DE LEITURA DO FILOSOFIA-NET
+## LISTA DE LINKS DO FILOSOFIA-NET
 
 - [Lista De Leitura Oficial](Lista_De_Leitura_Oficial)
-
-<div class="coluna-lateral" markdown="1">
-
-## LISTA DE LINKS
-
-- [Lista de links](lista_links)
-
-</div>
+- [Lista de links interessantes](lista_links)
 
 </aside>
 
