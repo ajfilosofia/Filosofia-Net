@@ -35,3 +35,4 @@ F.J.
 5. [Para que serve a filosofia? Para incomodar!](FJ_para-que-filosofia)
 6. [O olhar estranho: uma leitura hermenêutico-fenomenológica de “O Ovo e a Galinha” de Clarice Lispector.](FJ_ovo-galinha)
 7. [O que a filosofia não diz: o atópico como potência](FJ_atopico)
+8. [As formulações simples e a filosofia ruminante](FJ-filosofia-ruminante)
