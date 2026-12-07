@@ -196,7 +196,7 @@ Este espaço é um espaço de trocas de ideias. Diálogo intensivo e descontinua
 
 - [Lista De Leitura Oficial](Lista_De_Leitura_Oficial)
 
-<div class="bloco-links" markdown="1">
+<div class="coluna-lateral" markdown="1">
 
 ## LISTA DE LINKS
 
