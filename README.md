@@ -49,6 +49,10 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 .coluna-lateral { flex: 1; color: var(--preto); border: 5px solid var(--preto); padding: 1.25rem 1.5rem; background: var(--granulado) var(--concreto); }
 .coluna-lateral h2 { text-align: center; color: var(--preto); border-bottom: 5px solid var(--preto); margin-top: 0.2em; }
 .coluna-lateral ul { list-style: square; }
+/* bloco pequeno: lista de links */
+.bloco-links { margin-top: 1.5rem; padding-top: 1rem; border-top: 5px solid var(--preto); }
+.bloco-links h2 { font-size: 0.95rem; margin-top: 0; }
+.bloco-links ul { margin-bottom: 0; }
 @media (max-width: 700px) { .duas-colunas { flex-direction: column; } }
 /* fachada: o Verbo em três estágios (pedra, ranhura, pixel) */
 .fachada { background: var(--verde-painel); border: 5px solid var(--concreto); padding: 2.5rem 2rem 1.5rem; overflow: hidden; }
@@ -192,6 +196,14 @@ Este espaço é um espaço de trocas de ideias. Diálogo intensivo e descontinua
 
 - [Lista De Leitura Oficial](Lista_De_Leitura_Oficial)
 
+<div class="bloco-links" markdown="1">
+
+## Lista de links
+
+- [Lista de links](lista_links)
+
+</div>
+
 </aside>
 
 </div>
@@ -211,6 +223,7 @@ Este espaço é um espaço de trocas de ideias. Diálogo intensivo e descontinua
     <a href="#revista">Revista</a>
     <a href="#blogs">Blogs</a>
     <a href="Lista_De_Leitura_Oficial">Lista de leitura</a>
+    <a href="Lista_De_Links">Lista de links</a>
     <a href="#">Voltar ao topo ↑</a>
   </nav>
   <div class="carimbo"><small>Última atualização</small><b>{{ site.time | date: "%d/%m/%Y" }}</b><small>Filosofia-Net</small></div>
