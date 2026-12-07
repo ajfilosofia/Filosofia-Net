@@ -198,7 +198,7 @@ Este espaço é um espaço de trocas de ideias. Diálogo intensivo e descontinua
 
 <div class="bloco-links" markdown="1">
 
-## Lista de links
+## LISTA DE LINKS
 
 - [Lista de links](lista_links)
 
