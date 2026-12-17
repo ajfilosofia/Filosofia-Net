@@ -175,7 +175,7 @@ O pensamento!
   <a class="laje" href="Sant'_Um_Único"><span class="sigla">SANT’</span><span class="nome">Um Único</span></a>
   <!-- Blocos reservados: para ativar, troque <div> por <a href="..."> (e </div> por </a>), remova a classe "vazia" e preencha sigla e nome. -->
   <a class="laje" href="https://infosec.press/nomos/"><span class="sigla">Sirius</span><span class="nome">O tradutor</span></a>
-  <a class="laje"><span class="sigla">···</span><span class="nome">Em breve</span></div>
+  <div class="laje vazia"><span class="sigla">···</span><span class="nome">Em breve</span></div>
   <div class="laje vazia"><span class="sigla">···</span><span class="nome">Em breve</span></div>
   <div class="laje vazia"><span class="sigla">···</span><span class="nome">Em breve</span></div>
 </nav>
