@@ -154,14 +154,14 @@ O pensamento!
 
 <h2 class="titulo-bloco" id="revista">Revista Filosofia-net</h2>
 
-<a class="capa" href="revista-1">
+<a class="capa" href="revista">
   <span class="capa-faixa"><span>Periódico de ideias</span><span>Edições</span></span>
   <span class="capa-corpo">
     <span class="capa-titulo">Revista<br>Filosofia-net</span>
     <span class="capa-lema">Ensaios e produções das leituras coletivas, reunidos em edições.</span>
   </span>
   <span class="capa-base">
-    <span class="capa-numero">Nº 01</span>
+    <span class="capa-numero">----</span>
     <span class="capa-acesso">Ver todas as edições →</span>
   </span>
 </a>
