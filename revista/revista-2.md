@@ -72,17 +72,22 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 
 <div class="figura" markdown="1">
 
-![Pensador](../img/revista1.jpg)
-*A ser trocada!*
+![O homem diante da natureza](../img/revista2.jpg)
+Por Caspar David Friedrich - The photographic reproduction was done by Cybershot800i. (Diff), Domínio público, https://commons.wikimedia.org/wiki/Special:Redirect/page/1020146
 
 </div>
 
 <div class="texto-revista" markdown="1">
 
-TEXTO DE ABERTURA!  
-TEXTO DE ABERTURA!  
-TEXTO DE ABERTURA!  
+## Filosofia atópica (Aτοπική Φιλοσοφία) ##
 
+*O Atopos como crise da razão e abertura ao Outro*
+
+Na filosofia contemporânea (como em Derrida, Levinas ou Deleuze), o encontro com o "sem-lugar" representa o momento em que o pensamento racional atinge sua fronteira:
+
+• O limite do sistema: A filosofia tradicional tenta mapear e dar um "lugar" (topos) a cada coisa no mundo. O atopos é o que sabota esse mapa.
+
+• O espanto (thauma): Aristóteles dizia que a filosofia nasce do espanto. O atopos é a fonte contínua desse espanto—aquilo que não pode ser domesticado pela lógica e que obriga o pensamento a se reinventar.
 </div>
 
 <section class="textos" markdown="1">
