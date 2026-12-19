@@ -146,10 +146,10 @@
 </style>
 <!-- ===== fim do estilo ===== -->
 
-![Livro antigo](/img/Livro_antigo.jpg)
+![Livro antigo](../img/Livro_antigo.jpg)
 # "Para que serve a filosofia?" — Uma investigação literalmente inútil.
 
-[Sant' Um Único](Sant'_Um_Único)
+[Sant' Um Único](../Sant'_Um_Único.md)
 
 
 > "No fim, a longa linha de sua disputa chega a este ponto: que um [o filósofo] dá o preceito, e o outro [o historiador] o exemplo. (...)" — Sir Phillip Sidney [Em Defesa da Poesia]
