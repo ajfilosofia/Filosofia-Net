@@ -72,14 +72,16 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 
 <div class="figura" markdown="1">
 
-![Pensador](/img/revista1.jpg)
+![Pensador](../img/revista1.jpg)
 *A ser trocada!*
 
 </div>
 
 <div class="texto-revista" markdown="1">
 
-TEXTO DE ABERTURA!
+TEXTO DE ABERTURA!  
+TEXTO DE ABERTURA!  
+TEXTO DE ABERTURA!  
 
 </div>
 
