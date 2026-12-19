@@ -147,7 +147,7 @@
 <!-- ===== fim do estilo ===== -->
 # Sobre a Gênese "発生について"
 
-[Sant' Um Único](./Sant'_Um_Único)
+[Sant' Um Único](../Sant'_Um_Único)
 
 P
 
