@@ -73,7 +73,6 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 <div class="figura" markdown="1">
 
 ![O homem diante da natureza](../img/revista2.jpg)
-Por Caspar David Friedrich - The photographic reproduction was done by Cybershot800i. (Diff), Domínio público, https://commons.wikimedia.org/wiki/Special:Redirect/page/1020146
 
 </div>
 
