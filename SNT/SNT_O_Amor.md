@@ -148,9 +148,9 @@
 
 # O Amor: princípio dos princípios filosóficos
 
-[Sant' Um Único](Sant'_Um_Único)
+[Sant' Um Único](../Sant'_Um_Único.md)
 
-![stirner](/img/citação_stirner.jpg)
+![stirner](../img/citação_stirner.jpg)
 
 _"Um gole de conhaque
 Aquele toque em teu cetim
