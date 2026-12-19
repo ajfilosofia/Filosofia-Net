@@ -149,9 +149,9 @@
 
 # Textos
 
-- [Sobre A Gênese "発生について"](Sobre_A_Gênese)
-- [O filosofar é o mesmo que roteirizar](SANT_filosofar-roteirizar)
-- ["Para que serve a filosofia?" — Uma investigação literalmente inútil.](SNT_Para_Que_Serve_A_Filosofia)
-- [O Amor: o princípio dos princípios filosóficos](SNT_O_Amor)
-- [Das Revelações da Noite ou Notas de uma Filosofia Atópica](SNT_filosofia-atopica)
+- [Sobre A Gênese "発生について"](/SNT/Sobre_A_Gênese.md)
+- [O filosofar é o mesmo que roteirizar](/SNT/SANT_filosofar-roteirizar.md)
+- ["Para que serve a filosofia?" — Uma investigação literalmente inútil.](/SNT/SNT_Para_Que_Serve_A_Filosofia.md)
+- [O Amor: o princípio dos princípios filosóficos](/SNT/SNT_O_Amor.md)
+- [Das Revelações da Noite ou Notas de uma Filosofia Atópica](/SNT/SNT_filosofia-atopica.md)
 
