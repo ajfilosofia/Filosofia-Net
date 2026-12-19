@@ -148,7 +148,7 @@
 
 # Das Revelações da Noite ou Notas de uma Filosofia Atópica
 
-[Sant' Um Único](Sant'_Um_Único)
+[Sant' Um Único](../Sant'_Um_Único.md)
 
 <img width="736" height="736" alt="78a1fc5ae0d837e73007022652fd7ced" src="https://github.com/user-attachments/assets/989ee2a2-8ff2-4e59-bfcf-4ca94c769ae3" />
 
