@@ -28,12 +28,12 @@ E desde já afirmo que aqui a contradição é aceitável, pois não me comprome
 F.J.
 
 # Textos:
-1. [A dose certa do remédio: Epicuro e a resiliência](FJ_resiliencia)
-2. [Mundo e correspondência](FJ_verdade).
-3. [Sobre a origem da obra de arte](FJ_origem_obra_arte).
-4. [Wittgenstein: sobre a possibilidade de uma linguagem privada](FJ_linguagem-privada)
-5. [Para que serve a filosofia? Para incomodar!](FJ_para-que-filosofia)
-6. [O olhar estranho: uma leitura hermenêutico-fenomenológica de “O Ovo e a Galinha” de Clarice Lispector.](FJ_ovo-galinha)
-7. [O que a filosofia não diz: o atópico como potência](FJ_atopico)
-8. [As formulações simples e a filosofia ruminante](FJ-filosofia-ruminante)
-9. [A liberdade de Judas: um exercício filosófico sobre Deus e o mundo humano](FJ_judas)
+1. [A dose certa do remédio: Epicuro e a resiliência](/FJ/FJ_resiliencia.md)
+2. [Mundo e correspondência](/FJ/FJ_verdade.md).
+3. [Sobre a origem da obra de arte](/FJ/FJ_origem_obra_arte.md).
+4. [Wittgenstein: sobre a possibilidade de uma linguagem privada](/FJ/FJ_linguagem-privada.md)
+5. [Para que serve a filosofia? Para incomodar!](/FJ/FJ_para-que-filosofia.md)
+6. [O olhar estranho: uma leitura hermenêutico-fenomenológica de “O Ovo e a Galinha” de Clarice Lispector.](/FJ/FJ_ovo-galinha.md)
+7. [O que a filosofia não diz: o atópico como potência](/FJ/FJ_atopico.md)
+8. [As formulações simples e a filosofia ruminante](/FJ/FJ-filosofia-ruminante.md)
+9. [A liberdade de Judas: um exercício filosófico sobre Deus e o mundo humano](/FJ/FJ_judas.md)
