@@ -72,7 +72,7 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 
 <div class="figura" markdown="1">
 
-![Pensador](/img/revista1.jpg)
+![Pensador](../img/revista1.jpg)
 
 </div>
 
