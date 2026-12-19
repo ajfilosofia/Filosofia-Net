@@ -161,7 +161,7 @@ O pensamento!
     <span class="capa-lema">Ensaios e produções das leituras coletivas, reunidos em edições.</span>
   </span>
   <span class="capa-base">
-    <span class="capa-numero">----</span>
+    <span class="capa-numero"> </span>
     <span class="capa-acesso">Ver todas as edições →</span>
   </span>
 </a>
