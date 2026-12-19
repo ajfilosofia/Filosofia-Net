@@ -173,9 +173,9 @@ O pensamento!
   <a class="laje" href="FJ_O_Louco"><span class="sigla">FJ</span><span class="nome">O Louco</span></a>
   <a class="laje" href="RFZ_O_Espírito_Zombeteiro"><span class="sigla">RFZ</span><span class="nome">O Espírito Zombeteiro</span></a>
   <a class="laje" href="Sant'_Um_Único"><span class="sigla">SANT’</span><span class="nome">Um Único</span></a>
-  <!-- Blocos reservados: para ativar, troque <div> por <a href="..."> (e </div> por </a>), remova a classe "vazia" e preencha sigla e nome. -->
+  <a class="laje" href="RT_razaotropical"><span class="sigla">RT</span><span class="nome">Razão Tropical</span></a>
   <a class="laje" href="https://infosec.press/nomos/"><span class="sigla">Sirius</span><span class="nome">O tradutor</span></a>
-  <div class="laje vazia"><span class="sigla">···</span><span class="nome">Em breve</span></div>
+  <!-- Blocos reservados: para ativar, troque <div> por <a href="..."> (e </div> por </a>), remova a classe "vazia" e preencha sigla e nome. -->
   <div class="laje vazia"><span class="sigla">···</span><span class="nome">Em breve</span></div>
   <div class="laje vazia"><span class="sigla">···</span><span class="nome">Em breve</span></div>
 </nav>
