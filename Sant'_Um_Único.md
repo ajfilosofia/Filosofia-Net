@@ -3,7 +3,7 @@ title: "Sant' Um Único"
 layout: blog
 css: /css/sant.css
 favicon: /img/fj-favicon.jpg
-feed: /feed/SANT.xml.
+feed: /feed/SANT.xml
 ---
 
 # Sant' Um Único
