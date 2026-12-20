@@ -1,8 +1,8 @@
 title: "Filosofia-Net"
 description: "Blogs de filosofia"
 author: "Filosofia-Net"
-url: "https://ajfilosofia.github.io"
-baseurl: "/Filosofia-Net"
+url: "https://filonet.org"
+baseurl: ""
 
 plugins:
   - jekyll-feed
