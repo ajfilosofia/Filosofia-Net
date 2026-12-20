@@ -10,7 +10,7 @@ feed: /feed/SANT.xml.
 
 # Textos
 
-{% assign textos = site.categories["SANT"] | reverse %}
+{% assign textos = site.categories["SNT"] | reverse %}
 <ol>
 {% for texto in textos %}
   <li><a href="{{ texto.url | relative_url }}">{{ texto.title }}</a></li>
