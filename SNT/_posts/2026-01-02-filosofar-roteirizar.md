@@ -1,5 +1,9 @@
 ---
 title: "O filosofar é o mesmo que roteirizar"
+layout: blog
+css: /css/sant.css
+favicon: /img/fj-favicon.jpg
+feed: /feed/SANT.xml
 ---
 
 # O filosofar é o mesmo que roteirizar
