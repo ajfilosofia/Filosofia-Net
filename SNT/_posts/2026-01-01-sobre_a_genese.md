@@ -1,5 +1,9 @@
 ---
 title: "Sobre a Gênese"
+layout: blog
+css: /css/sant.css
+favicon: /img/fj-favicon.jpg
+feed: /feed/SANT.xml
 ---
 
 # Sobre a Gênese "発生について"
