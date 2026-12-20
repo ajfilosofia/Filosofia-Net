@@ -1,5 +1,5 @@
 ---
-title: "Sobre a Gênese "発生について""
+title: "Sobre a Gênese"
 ---
 
 # Sobre a Gênese "発生について"
