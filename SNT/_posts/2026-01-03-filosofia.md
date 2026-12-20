@@ -1,8 +1,12 @@
 ---
 title: "Para que serve a filosofia? — Uma investigação literalmente inútil."
+layout: blog
+css: /css/sant.css
+favicon: /img/fj-favicon.jpg
+feed: /feed/SANT.xml
 ---
 
-![Livro antigo](../img/Livro_antigo.jpg)
+![Livro antigo](/img/Livro_antigo.jpg)
 # "Para que serve a filosofia?" — Uma investigação literalmente inútil.
 
 [Sant' Um Único](../Sant'_Um_Único.md)
