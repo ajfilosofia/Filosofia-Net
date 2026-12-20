@@ -1,5 +1,5 @@
 
-<link rel="stylesheet" href="/Filosofia-Net/css/crs.css">
+<link rel="stylesheet" href="/css/crs.css">
 
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
