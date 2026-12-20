@@ -1,5 +1,5 @@
 ---
-title: ""Para que serve a filosofia?" — Uma investigação literalmente inútil."
+title: "Para que serve a filosofia? — Uma investigação literalmente inútil."
 ---
 
 ![Livro antigo](../img/Livro_antigo.jpg)
