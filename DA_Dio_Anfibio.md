@@ -16,7 +16,7 @@
 </div>
 
 <div class="diaspora-cover">
-  <img src="/Filosofia-Net/img/crs_capa.png"
+  <img src="/img/crs_capa.png"
        alt="Estrada sinuosa entre montanhas ao entardecer, no Appennino parmense.">
 </div>
 
