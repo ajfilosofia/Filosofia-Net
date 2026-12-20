@@ -1,5 +1,9 @@
-<link rel="stylesheet" href="/Filosofia-Net/css/fj.css">
-<link rel="icon" type="image/png" href="/Filosofia-Net/img/fj-favicon.jpg">
+---
+title: "FJ - O Louco"
+layout: blog
+css: /css/fj.css
+favicon: /img/fj-favicon.jpg
+---
 
 # FJ - O Louco
 
@@ -28,12 +32,9 @@ E desde já afirmo que aqui a contradição é aceitável, pois não me comprome
 F.J.
 
 # Textos:
-1. [A dose certa do remédio: Epicuro e a resiliência](/FJ/FJ_resiliencia.md)
-2. [Mundo e correspondência](/FJ/FJ_verdade.md).
-3. [Sobre a origem da obra de arte](/FJ/FJ_origem_obra_arte.md).
-4. [Wittgenstein: sobre a possibilidade de uma linguagem privada](/FJ/FJ_linguagem-privada.md)
-5. [Para que serve a filosofia? Para incomodar!](/FJ/FJ_para-que-filosofia.md)
-6. [O olhar estranho: uma leitura hermenêutico-fenomenológica de “O Ovo e a Galinha” de Clarice Lispector.](/FJ/FJ_ovo-galinha.md)
-7. [O que a filosofia não diz: o atópico como potência](/FJ/FJ_atopico.md)
-8. [As formulações simples e a filosofia ruminante](/FJ/FJ-filosofia-ruminante.md)
-9. [A liberdade de Judas: um exercício filosófico sobre Deus e o mundo humano](/FJ/FJ_judas.md)
+{% assign textos = site.categories["FJ"] | reverse %}
+<ol>
+{% for texto in textos %}
+  <li><a href="{{ texto.url | relative_url }}">{{ texto.title }}</a></li>
+{% endfor %}
+</ol>
