@@ -9,7 +9,10 @@
   {% feed_meta %}
 </head>
 <body>
-  <header><a href="{{ '/' | relative_url }}">Filosofia-Net</a></header>
+  <main class="markdown-body">
+  <h1><a href="{{ '/' | relative_url }}">Filosofia-Net</a></h1>
+  {{ content }}
+</main>
   <main>
     {{ content }}
   </main>
