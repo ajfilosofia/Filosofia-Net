@@ -1,3 +1,6 @@
+title: "Filosofia-Net"
+description: "Blogs de filosofia"
+author: "Filosofia-Net"
 url: "https://ajfilosofia.github.io"
 baseurl: "/Filosofia-Net"
 
@@ -7,6 +10,7 @@ plugins:
 permalink: /:categories/:title/
 
 feed:
+  posts_limit: 50
   categories:
     - FJ
     - SANT
@@ -18,9 +22,11 @@ defaults:
       layout: blog
       css: /css/fj.css
       favicon: /img/fj-favicon.jpg
+      feed: /feed/FJ.xml
   - scope:
       path: "SANT/_posts"
     values:
       layout: blog
       css: /css/sant.css
       favicon: /img/fj-favicon.jpg
+      feed: /feed/SANT.xml
