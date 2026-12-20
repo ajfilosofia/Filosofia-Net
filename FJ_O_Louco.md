@@ -39,3 +39,5 @@ F.J.
   <li><a href="{{ texto.url | relative_url }}">{{ texto.title }}</a></li>
 {% endfor %}
 </ol>
+
+<p><a href="{{ page.feed | relative_url }}">Assinar este blog (RSS)</a></p>
