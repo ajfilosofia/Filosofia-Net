@@ -25,20 +25,25 @@ body, .markdown-body {
   padding: 3em 1.5em 4em !important;
 }
 
-/* Nome do site, discreto no alto */
-.markdown-body > h1:first-child {
+/* Nome do site (cabecalho do layout), discreto no alto */
+header {
+  max-width: 38em;
+  margin: 0 auto;
+  padding: 3em 1.5em 0;
+  box-sizing: border-box;
   font-family: "Bodoni Moda", Georgia, serif;
   font-size: 0.95em;
-  font-weight: 400;
   letter-spacing: 0.3em;
   text-transform: uppercase;
   text-align: center;
-  border: 0;
+}
+header a {
+  display: block;
+  color: var(--cinza);
+  text-decoration: none;
   border-bottom: 1px solid var(--fio);
   padding-bottom: 0.8em;
-  margin: 0 0 3em;
 }
-.markdown-body > h1:first-child a { color: var(--cinza); text-decoration: none; }
 
 /* Demais titulos: Bodoni em caixa-alta espacada */
 .markdown-body h1:not(:first-child),
@@ -59,7 +64,7 @@ body, .markdown-body {
 .markdown-body h3 { font-size: 1em; border: 0; }
 
 /* Titulo da pagina: letra gotica */
-.markdown-body > h1:nth-of-type(2) {
+.markdown-body > h1:first-child {
   font-family: "Grenze Gotisch", "Bodoni Moda", serif;
   font-weight: 600;
   text-transform: none;
@@ -143,10 +148,12 @@ body, .markdown-body {
   font-size: 0.85em;
   text-align: center;
 }
+.assinar a { color: var(--osso); }
 
 ::selection { background: var(--sangue); color: var(--fundo); }
 
 @media (max-width: 600px) {
+  header { padding: 2em 1.1em 0; }
   .markdown-body { font-size: 17px; padding: 2em 1.1em 3em !important; }
-  .markdown-body > h1:nth-of-type(2) { font-size: 2.5em; }
+  .markdown-body > h1:first-child { font-size: 2.5em; }
 }
