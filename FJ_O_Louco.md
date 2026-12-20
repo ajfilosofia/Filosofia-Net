@@ -3,6 +3,7 @@ title: "FJ - O Louco"
 layout: blog
 css: /css/fj.css
 favicon: /img/fj-favicon.jpg
+feed: /feed/FJ.xml
 ---
 
 # FJ - O Louco
