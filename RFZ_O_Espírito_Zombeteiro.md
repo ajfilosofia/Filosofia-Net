@@ -19,9 +19,9 @@ feed: /feed/RFZ.xml
 <p><a href="{{ page.feed | relative_url }}">Assinar este blog (RSS)</a></p>
 
 - A Máquina Do Sentido - Teoria Não Universal Pós-Secular Da Percepção
-	- [Elementos Pré-Textuais](RFZ_Pré-Textuais)
-	- [Nota Metodológica](RFZ_Nota_Metodológica)
-	- [Cap. 3 - O Colar Budista](RFZ_O_Colar_Budista)
+	- [Elementos Pré-Textuais](/RFZ/RFZ_Pré-Textuais)
+	- [Nota Metodológica](/RFZ/RFZ_Nota_Metodológica)
+	- [Cap. 3 - O Colar Budista](/RFZ/RFZ_O_Colar_Budista)
 - Poesia
 	- [Prosa & Verso](https://lacra.ia.br/rafzmilhomens/) 
 - Astrologia
