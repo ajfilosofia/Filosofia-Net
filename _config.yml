@@ -14,6 +14,7 @@ feed:
   categories:
     - FJ
     - SANT
+    - RFZ
 
 defaults:
   - scope:
@@ -30,3 +31,10 @@ defaults:
       css: /css/sant.css
       favicon: /img/fj-favicon.jpg
       feed: /feed/SANT.xml
+  - scope:
+      path: "RFZ/_posts"
+    values:
+      layout: blog
+      css: /css/rfz.css
+      favicon: /img/fj-favicon.jpg
+      feed: /feed/RFZ.xml
