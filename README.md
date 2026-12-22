@@ -90,6 +90,63 @@ a.laje, a.laje:visited { text-decoration: none; }
 /* links sobre concreto */
 a.laje, a.laje:visited, .coluna-lateral a, .coluna-lateral a:visited { color: var(--preto); }
 a.laje:hover, .coluna-lateral a:hover { color: var(--concreto-claro); background-color: var(--preto); }
+/* redes e assinaturas */
+.redes-projeto {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+.bloco-rede {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 160px;
+  padding: 1.4rem 1.5rem;
+  background: var(--granulado) var(--concreto);
+  color: var(--preto);
+  border: 5px solid var(--preto);
+  box-shadow: var(--sombra);
+  text-decoration: none;
+}
+.bloco-rede h2 {
+  color: var(--preto);
+  border-bottom: 4px solid var(--preto);
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+.bloco-rede p {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+}
+.bloco-rede .acesso {
+  display: block;
+  padding-top: 0.6rem;
+  border-top: 3px solid var(--preto);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+a.bloco-rede,
+a.bloco-rede:visited {
+  color: var(--preto);
+}
+a.bloco-rede:hover {
+  background: var(--preto);
+  color: var(--concreto-claro);
+}
+a.bloco-rede:hover h2 {
+  color: var(--concreto-claro);
+  border-color: var(--concreto-claro);
+}
+a.bloco-rede:hover .acesso {
+  border-color: var(--concreto-claro);
+}
+@media (max-width: 600px) {
+  .redes-projeto {
+    grid-template-columns: 1fr;
+  }
+}
+  
 /* produções das leituras coletivas */
 .producoes { margin-bottom: 2rem; }
 .producoes h2 { margin-top: 0; }
@@ -119,7 +176,7 @@ a.capa:hover .capa-lema, a.capa:hover .capa-base { border-color: var(--concreto-
 @media (max-width: 520px) { .capa-base { flex-direction: column; align-items: flex-start; } }
 </style>
 
-<h2 class="subtitulo">Um ciberespaço para trocar uma ideia descontraída sobre filosofia</h2>
+<h2 class="subtitulo">Um ciberespaço filosófico</h2>
 
 <section class="fachada" aria-label="Abertura">
   <p class="v v1">No princípio era o Verbo.</p>
@@ -200,6 +257,43 @@ Este espaço é um espaço de trocas de ideias. Diálogo intensivo e descontinua
 </aside>
 
 </div>
+
+
+<nav class="redes-projeto" aria-label="Redes e assinaturas do projeto">
+
+  <a class="bloco-rede"
+     href="https://bolha.us/@filosofianet"
+     target="_blank"
+     rel="me noopener noreferrer">
+
+    <h2>Mastodon</h2>
+
+    <p>
+      Acompanhe o Filosofia-Net no Fediverso.
+      Ideias, publicações e atualizações do projeto.
+    </p>
+
+    <span class="acesso">Acessar perfil →</span>
+
+  </a>
+
+  <a class="bloco-rede"
+     href="{{ '/feed.xml' | relative_url }}"
+     target="_blank"
+     rel="noopener noreferrer">
+
+    <h2>RSS</h2>
+
+    <p>
+      Acompanhe as atualizações do site por meio
+      do feed RSS, sem depender de redes sociais.
+    </p>
+
+    <span class="acesso">Assinar feed →</span>
+
+  </a>
+
+</nav>
 
 <section class="coluna-texto producoes" id="producoes" markdown="1">
 
