@@ -6,8 +6,6 @@ favicon: /img/fj-favicon.jpg
 feed: /feed/CRS.xml
 ---
 
-<link rel="stylesheet" href="/css/crs.css">
-
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
   <div class="diaspora-initials">CRS</div>
