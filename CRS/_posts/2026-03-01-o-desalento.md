@@ -4,7 +4,7 @@ tipo: cronica
 ---
 
 <div class="diaspora-network">
-  <a href="/DA_Dio_Anfibio/">CRS · DIÁSPORA</a>
+  <a href="https://filonet.org/CRS_Diaspora/">CRS · DIÁSPORA</a>
 </div>
 
 <div class="diaspora-label">
@@ -15,7 +15,7 @@ tipo: cronica
 
 # O Desalento (Ou A Janela Do Nada)
 
-[CRS - Diáspora](/DA_Dio_Anfibio/)
+[CRS - Diáspora](https://filonet.org/CRS_Diaspora/)
 
 O silêncio foi a única saída para Antônio diante do absurdo. Qualquer outra via não parecia possibilidade. O desalento no ar se condensava no vidro da janela fechada. Estava frio lá fora, como as motivações das notícias da semana.
 
@@ -41,7 +41,7 @@ Publicado pela primeira vez em 02 de janeiro de 2026, no Substack, na série Cr�
 
 <div class="diaspora-menu">
   <a href="/CRS_Cronicas/">← Crônicas</a>
-  <a href="/DA_Dio_Anfibio/">Diáspora</a>
+  <a href="https://filonet.org/CRS_Diaspora/">Diáspora</a>
 </div>
 
 <div class="diaspora-footer">

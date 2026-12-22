@@ -4,7 +4,7 @@ tipo: ensaio
 ---
 
 <div class="diaspora-network">
-  <a href="/DA_Dio_Anfibio/">CRS · DIÁSPORA</a>
+  <a href="https://filonet.org/CRS_Diaspora/">CRS · DIÁSPORA</a>
 </div>
 
 <div class="diaspora-label">
@@ -14,7 +14,7 @@ tipo: ensaio
 
 # Para que serve a filosofia? — Quem está perguntando?
 
-[CRS - Diáspora](/DA_Dio_Anfibio/)
+[CRS - Diáspora](https://filonet.org/CRS_Diaspora/)
 
 *"A filosofia serve para deixar você confuso com perguntas."*
 — Fred, meu filho de 11 anos.
@@ -151,7 +151,7 @@ De qualquer modo, a confusão agora é minha.
 
 <div class="diaspora-menu">
   <a href="/CRS_Ensaios/">← Ensaios</a>
-  <a href="/DA_Dio_Anfibio/">Diáspora</a>
+  <a href="https://filonet.org/CRS_Diaspora/">Diáspora</a>
 </div>
 
 <div class="diaspora-footer">

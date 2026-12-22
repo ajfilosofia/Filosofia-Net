@@ -4,7 +4,7 @@ tipo: cronica
 ---
 
 <div class="diaspora-network">
-  <a href="/DA_Dio_Anfibio/">CRS · DIÁSPORA</a>
+  <a href="/CRS_Diaspora/">CRS · DIÁSPORA</a>
 </div>
 
 <div class="diaspora-label">
@@ -54,7 +54,7 @@ Da próxima vez que eu ligar, talvez a mesma pessoa reconheça meu nome antes qu
 
 <div class="diaspora-menu">
   <a href="/CRS_Cronicas/">← Crônicas</a>
-  <a href="/DA_Dio_Anfibio/">Diáspora</a>
+  <a href="/CRS_Diaspora/">Diáspora</a>
 </div>
 
 <div class="diaspora-footer">
