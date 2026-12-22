@@ -40,7 +40,8 @@ defaults:
       favicon: /img/fj-favicon.jpg
       feed: /feed/RFZ.xml
   - scope:
-      path: "CRS/_posts"
+      path: "CRS"
+      type: "pages"
     values:
       layout: blog
       css: /css/crs.css
