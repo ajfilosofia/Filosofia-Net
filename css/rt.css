@@ -1,43 +1,71 @@
 @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
 
-body {
-  background: #000;
-  color: #33ff33;
+:root {
+  --background: #fffdf5;
+  --surface: #fff9e8;
+  --surface-code: #fff5d6;
+  --text: #514a38;
+  --heading: #b8860b;
+  --accent: #d6a62e;
+  --accent-hover: #f2d477;
+  --border: #eadba9;
+  --user: #b8860b;
+  --path: #a47b32;
 }
+
+body {
+  background: var(--background);
+  color: var(--text);
+}
+
 body, p, li, h1, h2, h3, h4, a, strong, em,
 .site-title, .site-header, .site-footer, code, pre {
   font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace !important;
 }
-h1, h2, h3, h4, a, strong, .site-title, .site-title:visited {
-  color: #00ff00;
+
+h1, h2, h3, h4, a, strong,
+.site-title, .site-title:visited {
+  color: var(--heading);
 }
+
 h1, h2, h3, .site-title {
-  text-shadow: 0 0 6px rgba(0, 255, 0, 0.5);
+  text-shadow: 0 1px 2px rgba(184, 134, 11, 0.12);
 }
+
 hr {
   border: 0 !important;
-  border-top: 2px dashed #00ff00 !important;
+  border-top: 2px dashed var(--border) !important;
   width: 120px;
   height: 0;
   margin: 2rem auto;
   background: none;
 }
+
+a {
+  text-decoration-color: var(--border);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
 a:hover {
-  background: #00ff00;
-  color: #000;
+  background: var(--accent-hover);
+  color: #51401b;
   text-shadow: none;
 }
+
 code, pre {
-  background: #0a0a0a;
-  color: #00ff00;
-  border: 1px solid #00ff00;
+  background: var(--surface-code);
+  color: #806018;
+  border: 1px solid var(--border);
+  border-radius: 5px;
 }
+
 img {
   display: block;
   margin: 0 auto;
   max-width: 100%;
   height: auto;
 }
+
 .wrapper,
 .container-lg {
   max-width: 650px !important;
@@ -47,8 +75,15 @@ p, li {
   text-align: justify;
 }
 
-.user { color: #00ff00; font-weight: bold; }
-.path { color: #5599ff; font-weight: bold; }
+.user {
+  color: var(--user);
+  font-weight: bold;
+}
+
+.path {
+  color: var(--path);
+  font-weight: bold;
+}
 
 /* Remove as linhas embaixo dos títulos e das áreas do tema */
 .markdown-body h1,
@@ -58,6 +93,7 @@ h2 {
   border-bottom: none !important;
   padding-bottom: 0;
 }
+
 .site-header,
 .site-footer {
   border: none !important;
@@ -70,11 +106,12 @@ h1,
 .site-header .wrapper {
   text-align: center !important;
 }
+
 .site-title {
   float: none !important;
 }
 
-/* Coluna de leitura estreita e centralizada (layout blog.html) */
+/* Coluna de leitura estreita e centralizada */
 header,
 main {
   max-width: 650px;
@@ -84,10 +121,30 @@ main {
   padding-right: 1.5rem;
   box-sizing: border-box;
 }
+
 header {
   text-align: center;
 }
+
 pre {
   max-width: 100%;
   overflow-x: auto;
+}
+
+/* Seleção de texto em amarelo */
+::selection {
+  background: #f2d477;
+  color: #51401b;
+}
+
+/* Realce de citações */
+blockquote {
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  padding: 0.8rem 1rem;
+}
+
+/* Separação suave entre elementos */
+.site-footer {
+  color: #998b68;
 }
