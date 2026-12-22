@@ -1,6 +1,6 @@
 ---
-title: "CRS - Ensaios"
-permalink: /CRS_Ensaios/
+title: "CRS - Sobre"
+permalink: /CRS_Sobre/
 ---
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
