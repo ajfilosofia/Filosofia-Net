@@ -12,8 +12,7 @@ permalink: /:categories/:title/
 feed:
   posts_limit: 50
   categories:
-    - FJ:
-      title: "Filosofia e Justiça"
+    - FJ
     - SANT
     - RFZ
     - CRS
