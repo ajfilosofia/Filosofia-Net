@@ -1,5 +1,5 @@
 
-<link rel="stylesheet" href="/Filosofia-Net/css/crs.css">
+<link rel="stylesheet" href="./css/crs.css">
 
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
@@ -7,7 +7,7 @@
   <h1 class="diaspora-title">Diáspora</h1>
   <div class="diaspora-fields">PSICOLOGIA · FILOSOFIA · LITERATURA</div>
   <nav class="diaspora-menu">
-    <a href="DA_Dio_Anfibio">Início</a>
+    <a href="./CRS_Diaspora">Início</a>
     <a href="CRS_Cronicas">Crônicas</a>
     <a href="CRS_Ensaios">Ensaios</a>
     <a href="CRS_Fragmentos">Fragmentos</a>
@@ -23,9 +23,16 @@ Encontros com outros autores e outras formas de pensar.
 </div>
 
 ---
-
-*Ainda sem publicações.*
-
+{% assign textos = site.categories["CRS"] | where: "tipo", "leituras" | reverse %}
+{% if textos.size > 0 %}
+<ol>
+{% for texto in textos %}
+  <li><a href="{{ texto.url | relative_url }}">{{ texto.title }}</a></li>
+{% endfor %}
+</ol>
+{% else %}
+<p>Ainda não há textos nesta seção.</p>
+{% endif %}
 ---
 
 <div class="diaspora-footer">
