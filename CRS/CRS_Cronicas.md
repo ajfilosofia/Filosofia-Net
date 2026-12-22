@@ -24,16 +24,12 @@ A experiência cotidiana e sua elaboração literária.
 
 ---
 
-## [As cidades do meu nome](CRS_As_Cidades_Do_Meu_Nome)
-
-
----
-
-## [Nem Doeu](DA_Nem_Doeu)
-
----
-
-## [O Desalento (Ou A Janela Do Nada)](DA_O_Desalento(Ou_A_Janela_Do_Nada))
+{% assign textos = site.categories["CRS"] | where: "tipo", "cronica" | reverse %}
+<ol>
+{% for texto in textos %}
+  <li><a href="{{ texto.url | relative_url }}">{{ texto.title }}</a></li>
+{% endfor %}
+</ol>
 
 ---
 
