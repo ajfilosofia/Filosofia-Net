@@ -1,6 +1,7 @@
-
-<link rel="stylesheet" href="../css/crs.css">
-
+---
+title: "CRS - Ensaios"
+permalink: /CRS_Ensaios/
+---
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
   <div class="diaspora-initials">CRS</div>
