@@ -78,6 +78,10 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 
 <div class="texto-revista" markdown="1">
 
+A segunda edição da revista Filosofia-net propõe pensar os encontros improváveis entre a filosofia e o outro. O que acontece com ela quando se depara com o mundo? Com as demais áreas do conhecimento? Com os saberes ancestrais ou ainda os tácitos e não formalmente elaborados? A filosofia tenta uma forma de dominação pela afirmação de uma teorização mais fundamental? Ou perde-se na sua instrumentalização pelos atores no mundo?
+
+Muitas perguntas que provocam o pensamento, e o dispõe a caminho de uma necessária formulação do problema. Esse é o problema da filosofia atópica: não ter um lugar próprio. É o desafio do filósofo que se encontra com o mundo. Ou do entusiasta que se arrisca a filosofar.
+
 ## Filosofia atópica (Aτοπική Φιλοσοφία) ##
 
 *O Atopos como crise da razão e abertura ao Outro*
@@ -95,8 +99,8 @@ Na filosofia contemporânea (como em Derrida, Levinas ou Deleuze), o encontro co
 
 **[O que a filosofia não diz: o atópico como potência](/fj/atopico)** - *F.J.*
 
-**[Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](/RFZ/RFZ_Sinédoque_Fora_De_Mim.md)** - *RFZ O Espírito Zombeteiro*
+**[Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](/rfz/inedoque-fora-de-mim)** - *RFZ O Espírito Zombeteiro*
 
-**[Das Revelações da Noite ou Notas de uma Filosofia Atópica](/SNT/SNT_Para_Que_Serve_A_Filosofia.md)** - *Sant’ Um Único*
+**[Das Revelações da Noite ou Notas de uma Filosofia Atópica](/snt/atopica)** - *Sant’ Um Único*
 
 </section>
