@@ -1,5 +1,5 @@
 
-<link rel="stylesheet" href="/Filosofia-Net/css/crs.css">
+<link rel="stylesheet" href="../css/crs.css">
 
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
@@ -7,7 +7,7 @@
   <h1 class="diaspora-title">Diáspora</h1>
   <div class="diaspora-fields">PSICOLOGIA · FILOSOFIA · LITERATURA</div>
   <nav class="diaspora-menu">
-    <a href="DA_Dio_Anfibio">Início</a>
+    <a href="../CRS_Diaspora.md">Início</a>
     <a href="CRS_Cronicas"><strong>Crônicas</strong></a>
     <a href="CRS_Ensaios">Ensaios</a>
     <a href="CRS_Fragmentos">Fragmentos</a>
