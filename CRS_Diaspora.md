@@ -1,3 +1,10 @@
+---
+title: "CRS - Diáspora"
+layout: blog
+css: /css/crs.css
+favicon: /img/fj-favicon.jpg
+feed: /feed/CRS.xml
+---
 
 <link rel="stylesheet" href="/css/crs.css">
 
