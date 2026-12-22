@@ -1,5 +1,7 @@
-
-<link rel="stylesheet" href="../css/crs.css">
+---
+title: "CRS - Crônicas"
+permalink: /CRS_Cronicas/
+---
 
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
