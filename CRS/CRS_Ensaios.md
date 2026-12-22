@@ -8,12 +8,12 @@ permalink: /CRS_Ensaios/
   <h1 class="diaspora-title">Diáspora</h1>
   <div class="diaspora-fields">PSICOLOGIA · FILOSOFIA · LITERATURA</div>
   <nav class="diaspora-menu">
-    <a href="../CRS_Diaspora">Início</a>
-    <a href="CRS_Cronicas">Crônicas</a>
-    <a href="CRS_Ensaios"><strong>Ensaios</strong></a>
-    <a href="CRS_Fragmentos">Fragmentos</a>
-    <a href="CRS_Leituras">Leituras</a>
-    <a href="CRS_Sobre">Sobre</a>
+    <a href="https://filonet.org/CRS_Diaspora/">Início</a>
+    <a href="/CRS_Cronicas/">Crônicas</a>
+    <a href="/CRS_Ensaios/">Ensaios</a>
+    <a href="/CRS_Fragmentos/">Fragmentos</a>
+    <a href="/CRS_Leituras/">Leituras</a>
+    <a href="/CRS_Sobre/">Sobre</a>
   </nav>
 </div>
 
