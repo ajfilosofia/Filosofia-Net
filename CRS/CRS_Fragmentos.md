@@ -1,11 +1,11 @@
 ---
 title: "CRS - Fragmentos"
 layout: blog
+permalink: /CRS_Fragmentos/
 css: /css/crs.css
 favicon: /img/fj-favicon.jpg
 feed: /feed/CRS.xml
 ---
-<link rel="stylesheet" href="./css/crs.css">
 
 <div class="diaspora-header">
   <div class="diaspora-network">FILOSOFIA-NET</div>
