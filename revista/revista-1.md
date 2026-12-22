@@ -98,7 +98,7 @@ Espero que apreciem a leitura e se sintam desafiados a também pensar a questão
 
 **[Para que serve a filosofia? — Quem está perguntando?](DA_Pra_que_serve)** - *CRS - Diáspora*
 
-**[Para que serve a filosofia? Para incomodar!](FJ_para-que-filosofia)** - *F.J.*
+**[Para que serve a filosofia? Para incomodar!](/fj/para-que-filosofia)** - *F.J.*
 
 **[Para Que Serve A Filosofia? Sobre Os Privilégios Nas Torres De Marfim](RFZ_Para_Que_Serve_A_Filosofia)** - *RFZ O Espírito Zombeteiro*
 
