@@ -43,17 +43,12 @@ Mais do que oferecer respostas, Diáspora pretende ser um espaço de elaboraçã
 
 <div class="diaspora-label">DO ARQUIVO</div>
 
-<h3><a href="DA_Pra_que_serve">Para que serve a filosofia? — Quem está perguntando?</a></h3>
-
-<hr>
-
-<h3><a href="DA_Nem_Doeu">Nem Doeu</a></h3>
-
-<hr>
-
-<h3><a href="DA_O_Desalento(Ou_A_Janela_Do_Nada)">O Desalento (Ou A Janela Do Nada)</a></h3>
-
-<hr>
+{% assign textos = site.categories["CRS"] | reverse %}
+<ol>
+{% for texto in textos %}
+  <li><a href="{{ texto.url | relative_url }}">{{ texto.title }}</a></li>
+{% endfor %}
+</ol>
 
 <div class="diaspora-footer">
 CRS — Diáspora · Filosofia-Net
