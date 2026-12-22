@@ -99,7 +99,7 @@ Na filosofia contemporânea (como em Derrida, Levinas ou Deleuze), o encontro co
 
 **[O que a filosofia não diz: o atópico como potência](/fj/atopico)** - *F.J.*
 
-**[Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](/rfz/inedoque-fora-de-mim)** - *RFZ O Espírito Zombeteiro*
+**[Sinédoque Fora De Mim: Quando O Atópico Sou Eu, Eu Mesmo E Meu Texto](/rfz/sinedoque-fora-de-mim)** - *RFZ O Espírito Zombeteiro*
 
 **[Das Revelações da Noite ou Notas de uma Filosofia Atópica](/snt/atopica)** - *Sant’ Um Único*
 
