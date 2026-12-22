@@ -43,16 +43,24 @@ defaults:
       favicon: /img/fj-favicon.jpg
       feed: /feed/RFZ.xml
 
-  - scope:
+   - scope:
       path: "CRS"
       type: "pages"
     values:
       layout: blog
       css: /css/crs.css
       favicon: /img/fj-favicon.jpg
+     
+   - scope:
+      path: "CRS/_posts"
+      type: "posts"
+    values:
+      layout: blog
+      css: /css/crs.css
+      favicon: /img/fj-favicon.jpg
       feed: /feed/CRS.xml
 
-  - scope:
+   - scope:
       path: "RT/_posts"
     values:
       layout: blog
