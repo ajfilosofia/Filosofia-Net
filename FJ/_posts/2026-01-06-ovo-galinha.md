@@ -2,7 +2,7 @@
 title: "O olhar estranho: uma leitura hermenêutico-fenomenológica de “O Ovo e a Galinha” de Clarice Lispector"
 ---
 
-[← Voltar para FJ - O Louco](/Filosofia-Net/FJ_O_Louco)
+[← Voltar para FJ - O Louco](/FJ_O_Louco)
 
 ## **O olhar estranho**: uma leitura hermenêutico-fenomenológica de “O Ovo e a Galinha” de Clarice Lispector.
 ## F.J. e D.G.S.
