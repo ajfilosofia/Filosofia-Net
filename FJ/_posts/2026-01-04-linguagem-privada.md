@@ -2,7 +2,7 @@
 title: "Wittgenstein: sobre a possibilidade de uma linguagem privada"
 ---
 
-[← Voltar para FJ - O Louco](/Filosofia-Net/FJ_O_Louco)
+[← Voltar para FJ - O Louco](/FJ_O_Louco)
 
 ## Wittgenstein: sobre a possibilidade de uma linguagem privada
 
