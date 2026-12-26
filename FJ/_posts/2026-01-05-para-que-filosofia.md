@@ -2,7 +2,7 @@
 title: "Para que serve a filosofia? Para incomodar!"
 ---
 
-[← Voltar para FJ - O Louco](/Filosofia-Net/FJ_O_Louco)
+[← Voltar para FJ - O Louco](/FJ_O_Louco)
 
 ## Para que serve a filosofia? Para incomodar!
 
