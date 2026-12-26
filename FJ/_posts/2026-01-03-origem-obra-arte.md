@@ -2,7 +2,7 @@
 title: "Sobre a origem da obra de arte"
 ---
 
-[← Voltar para FJ - O Louco](/Filosofia-Net/FJ_O_Louco)
+[← Voltar para FJ - O Louco](/FJ_O_Louco)
 
 Este resumo do livro A Origem da Obra de Arte, de Martin Heidegger, foi elaborado na disciplina de Filosofia Contemporânea próximo do final de minha graduação em Filosofia. Já mais maduro na leitura heideggeriana, busquei articular seus conceitos de uma forma didática. Um desafio, dada a inicial obscuridade do jargão desse filósofo. 
 
