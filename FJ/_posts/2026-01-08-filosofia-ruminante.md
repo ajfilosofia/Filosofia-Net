@@ -2,7 +2,7 @@
 title: "As formulações simples e a filosofia ruminante"
 ---
 
-[← Voltar para FJ - O Louco](/Filosofia-Net/FJ_O_Louco)
+[← Voltar para FJ - O Louco](/FJ_O_Louco)
 
 ## As formulações simples e a filosofia ruminante
 ## F.J.
