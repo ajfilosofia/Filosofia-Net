@@ -2,7 +2,7 @@
 title: "O comprometimento da filosofia"
 ---
 
-[← Voltar para FJ - O Louco](/Filosofia-Net/FJ_O_Louco)
+[← Voltar para FJ - O Louco](/FJ_O_Louco)
 
 ## O comprometimento da filosofia
 
