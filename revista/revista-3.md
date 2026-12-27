@@ -97,6 +97,4 @@ Essa diferenciação, ainda assim, é algo a se pensar, devido a uma questão de
 
 **[Antes da pergunta](https://filonet.org/crs/antes-da-pergunta/)** - *CRS*
 
-
-
 </section>
