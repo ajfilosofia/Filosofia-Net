@@ -68,6 +68,7 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
   .textos { grid-template-columns: 1fr; }
 }
 </style>
+
 # Revista Filosofia-net #3
 
 <div class="figura" markdown="1">
@@ -95,6 +96,6 @@ Essa diferenciação, ainda assim, é algo a se pensar, devido a uma questão de
 
 **[Literalidade & Realidade](https://comuna.social.br/b/nomos/literalidade-e-realidade)** - *Sirius*
 
-**[Antes da pergunta](https://filonet.org/crs/antes-da-pergunta/)** - *CRS*
+**[Antes da pergunta](/crs/antes-da-pergunta/)** - *CRS*
 
 </section>
