@@ -3,7 +3,17 @@ title: "Antes da pergunta: uma investigação sobre a constituição dos problem
 tipo: ensaio
 ---
 
+<div class="diaspora-network">
+  <a href="/CRS_Diaspora/">CRS · DIÁSPORA</a>
+</div>
+
+<div class="diaspora-label">
+  <a href="/CRS_Ensaios/">ENSAIOS</a>
+</div>
+
 # Antes da pergunta: uma investigação sobre a constituição dos problemas filosóficos
+
+[CRS - Diáspora](/CRS_Diaspora/)
 
 ## Tema de Janeiro: Compromissos Filosóficos (Sobre a Literalidade dos Conceitos Filosóficos)
 
@@ -513,3 +523,13 @@ E, ao mesmo tempo, evitar que os mistérios da realidade sejam prematuramente di
 - LEWIS, Charlton T.; SHORT, Charles. *A Latin Dictionary*.
 - LIDDELL, Henry George; SCOTT, Robert; JONES, Henry Stuart. *A Greek-English Lexicon*.
 
+---
+
+<div class="diaspora-menu">
+  <a href="/CRS_Ensaios/">← Ensaios</a>
+  <a href="/CRS_Diaspora/">Diáspora</a>
+</div>
+
+<div class="diaspora-footer">
+CRS — Diáspora · Filosofia-Net
+</div>
