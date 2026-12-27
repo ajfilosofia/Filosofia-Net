@@ -72,16 +72,11 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 
 <div class="figura" markdown="1">
 
-![O homem diante da natureza](../img/revista2.jpg)
+![O homem diante da natureza](../img/revista3.jpg)
 
 </div>
 
 <div class="texto-revista" markdown="1">
-
-BLA BLA BLA
-
-BLA BLA BLA
-
 
 ## Compromissos Filosóficos (Sobre a Literalidade dos Conceitos Filosóficos):
 Este tema foi pensado por meio de uma conversa referente a possibilidade da existência de um "Genius Loci", algo análogo a uma psykhé só que seria de um ambiente.
@@ -100,7 +95,7 @@ Essa diferenciação, ainda assim, é algo a se pensar, devido a uma questão de
 
 **[Literalidade & Realidade](https://comuna.social.br/b/nomos/literalidade-e-realidade)** - *Sirius*
 
-**[Antes da pergunta: uma investigação sobre a constituição dos problemas filosóficos](https://filonet.org/crs/antes-da-pergunta/)** - *CRS*
+**[Antes da pergunta](https://filonet.org/crs/antes-da-pergunta/)** - *CRS*
 
 
 
