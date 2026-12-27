@@ -71,7 +71,7 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
 # Revista Filosofia-net #3
 
 <div class="figura">
-  <p><img src="../img/revista3.jpg" alt="O homem diante da natureza"></p>
+  <p><img src="./img/revista3.jpg" alt="Caminhos"></p>
 </div>
 
 <div class="texto-revista">
