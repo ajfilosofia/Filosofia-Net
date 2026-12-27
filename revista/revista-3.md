@@ -68,34 +68,23 @@ a:focus-visible { outline: 3px solid var(--concreto-claro); outline-offset: 3px;
   .textos { grid-template-columns: 1fr; }
 }
 </style>
-
 # Revista Filosofia-net #3
 
-<div class="figura" markdown="1">
-
-![O homem diante da natureza](../img/revista3.jpg)
-
+<div class="figura">
+  <p><img src="../img/revista3.jpg" alt="O homem diante da natureza"></p>
 </div>
 
-<div class="texto-revista" markdown="1">
+<div class="texto-revista">
+  <h2>Compromissos Filosóficos (Sobre a Literalidade dos Conceitos Filosóficos):</h2>
+  <p>Este tema foi pensado por meio de uma conversa referente a possibilidade da existência de um "Genius Loci", algo análogo a uma psykhé só que seria de um ambiente.</p>
+  <p>Então entramos na discussão sobre Literalidade e Realidade, uma possível percepção é de que a literalidade é a descrição natural do fenômeno enquanto a realidade é a descrição existencial do fenômeno. Para ser mais claro: dizer que empurrei uma bola com a barriga pode ter duas maneiras de dizer. 1. Eu empurrei com a barriga de facto (literal) 2. Eu dei um jeito sem os meios adequados (real).</p>
+  <p>Tudo que é literal é real, mas não necessariamente o contrário nesse contexto.</p>
+  <p>Essa diferenciação, ainda assim, é algo a se pensar, devido a uma questão de ser possível pensar em algo que necessariamente diferencie o que é literal e o que é real no discurso. Então isso é o que irá alcançar o tema: Quais são os compromissos da filosofia com os seus conceitos? É possível existir uma diferença necessária entre literal e real?</p>
+</div>
 
-## Compromissos Filosóficos (Sobre a Literalidade dos Conceitos Filosóficos):
-Este tema foi pensado por meio de uma conversa referente a possibilidade da existência de um "Genius Loci", algo análogo a uma psykhé só que seria de um ambiente.
-
-Então entramos na discussão sobre Literalidade e Realidade, uma possível percepção é de que a literalidade é a descrição natural do fenômeno enquanto a realidade é a descrição existencial do fenômeno. Para ser mais claro: dizer que empurrei uma bola com a barriga pode ter duas maneiras de dizer. 1. Eu empurrei com a barriga de facto (literal) 2. Eu dei um jeito sem os meios adequados (real).
-
-Tudo que é literal é real, mas não necessariamente o contrário nesse contexto.
-
-Essa diferenciação, ainda assim, é algo a se pensar, devido a uma questão de ser possível pensar em algo que necessariamente diferencie o que é literal e o que é real no discurso. Então isso é o que irá alcançar o tema: Quais são os compromissos da filosofia com os seus conceitos? É possível existir uma diferença necessária entre literal e real?</div>
-
-<section class="textos" markdown="1">
-
-## Textos
-
-**[O comprometimento da filosofia](/fj/compromisso-filosofia/)** - *F.J.*
-
-**[Literalidade & Realidade](https://comuna.social.br/b/nomos/literalidade-e-realidade)** - *Sirius*
-
-**[Antes da pergunta](/crs/antes-da-pergunta/)** - *CRS*
-
+<section class="textos">
+  <h2>Textos</h2>
+  <p><strong><a href="/fj/compromisso-filosofia/">O comprometimento da filosofia</a></strong> - <em>F.J.</em></p>
+  <p><strong><a href="https://comuna.social.br/b/nomos/literalidade-e-realidade">Literalidade &amp; Realidade</a></strong> - <em>Sirius</em></p>
+  <p><strong><a href="/crs/antes-da-pergunta/">Antes da pergunta</a></strong> - <em>CRS</em></p>
 </section>
