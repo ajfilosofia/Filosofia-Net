@@ -25,10 +25,12 @@ Investigações e reflexões sobre a existência, o sujeito e a sociedade.
 
 ---
 
-## [Para que serve a filosofia?](DA_Pra_que_serve)
-
-*Quem está perguntando?*
-
+{% assign textos = site.categories["CRS"] | where: "tipo", "ensaio" | reverse %}
+<ol>
+{% for texto in textos %}
+  <li><a href="{{ texto.url | relative_url }}">{{ texto.title }}</a></li>
+{% endfor %}
+</ol>
 ---
 
 <div class="diaspora-footer">
