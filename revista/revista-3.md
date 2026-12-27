@@ -100,6 +100,8 @@ Essa diferenciação, ainda assim, é algo a se pensar, devido a uma questão de
 
 **[Literalidade & Realidade](https://comuna.social.br/b/nomos/literalidade-e-realidade)** - *Sirius*
 
+**[Antes da pergunta: uma investigação sobre a constituição dos problemas filosóficos](https://filonet.org/crs/antes-da-pergunta/)** - *CRS*
+
 
 
 </section>
