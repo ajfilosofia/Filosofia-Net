@@ -100,5 +100,6 @@ A revista Filosofia-net surgiu com a intenção de reunir as produções temáti
 
 - [1ª Edição: **Para quê serve a filosofia?**](/revista/revista-1.md)
 - [2ª Edição: **Filosofia atópica**](/revista/revista-2.md)
+- [3ª Edição: **Compromissos Filosóficos**](/revista/revista-3.md)
 
 </div>
