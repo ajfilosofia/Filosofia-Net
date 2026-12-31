@@ -8,7 +8,7 @@ feed: /feed/SANT.xml
 
 # Investigação fenomenológica do trabalho (ação) e seus tipos. [resumo]
 
-[Sant' Um Único](../Sant'_Um_Único.md)
+[Sant' Um Único](https://filonet.org/Sant'_Um_%C3%9Anico/)
 
 <img width="736" height="736" alt="78a1fc5ae0d837e73007022652fd7ced" src="/img/falatorio.jpg" />
 
