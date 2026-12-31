@@ -1,5 +1,9 @@
 ---
 title: "Investigação fenomenológica do trabalho (ação) e seus tipos"
+layout: blog
+css: /css/sant.css
+favicon: /img/fj-favicon.jpg
+feed: /feed/SANT.xml
 ---
 
 # Investigação fenomenológica do trabalho (ação) e seus tipos. [resumo]
